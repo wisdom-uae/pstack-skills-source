@@ -2,9 +2,9 @@
 
 - Repository: https://github.com/cursor/plugins
 - Path: `pstack/`
-- Version: 0.15.29
-- Commit: `190d28736eff128ec94f502a22c7fe0c4b56cd37`
-- Synced: 2026-10-21
+- Version: 0.15.51
+- Commit: `a19705b938adff9da71d626b13e8c7901370f8ef`
+- Synced: 2026-12-05
 
 Every directory under upstream `pstack/skills/` is mirrored.
 `tdd` and `teach` are published as `pstack-tdd` and `pstack-teach` to avoid
