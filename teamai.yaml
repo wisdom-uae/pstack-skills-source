@@ -17,10 +17,12 @@ publicSkills:
   - in-your-own-words
   - interrogate
   - ketchup
+  - ketchup-video
   - maintain-formal-verification-skill
   - maintain-verification-skill
   - make-bot-ui
   - no-comments
+  - no-prose
   - poteto-help
   - poteto-mode
   - principle-attack-the-premise
@@ -51,9 +53,11 @@ publicSkills:
   - pstack-teach
   - recall
   - reflect
+  - reframe
   - setup-pstack
   - sharpen
   - show-me-your-work
+  - statechart
   - swarm
   - technical-writing
   - typescript-best-practices
